@@ -1,5 +1,6 @@
 # Welcome to the Predictions wiki!
 
+* Feb 28th 2023 - Looks like a stock market drop.
 
 **The Rise of Anti-Intellectualism**
  - Reading books and being a student for life is frowned upon. Burning books!!
