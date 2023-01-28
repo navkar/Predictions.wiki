@@ -31,13 +31,24 @@
 
 **Government Shutdowns**
  - Viciousness between parties
- - Dems will collapse. CCP party is the master.
+ - Dems will collapse. CCP party is the master, Dems are puppet.
  - Trump will be back in 2028. 
  - Kosovo conflict.
  - Dollar will collapse. 
 
 **Covid again in 2023**
  - Illness
+ - Depression & Mental health campaigns
+ - 
+
+**Business Partnerships and Money**
+ - Big theme?
+
+**Meditations**
+ - Heart energy
+ - What is right for you?
+ - Self empowerment
+ - What is your priority in life?
 
 **Generative AI**
  - Google beating tech
@@ -45,3 +56,4 @@
  - Scandal about EV batteries
  - Metaverse - Meta might be a flop. Incarnations of several Metaverses.
  - 
+
