@@ -36,3 +36,12 @@
  - Kosovo conflict.
  - Dollar will collapse. 
 
+**Covid again in 2023**
+ - Illness
+
+**Generative AI**
+ - Google beating tech
+ - AI based search
+ - Scandal about EV batteries
+ - Metaverse - Meta might be a flop. Incarnations of several Metaverses.
+ - 
