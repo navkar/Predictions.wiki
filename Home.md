@@ -28,3 +28,11 @@
 * United Health Care
 * DOW-30 
 * ProShares UltraPro Short Dow30 (SDOW)
+
+**Government Shutdowns**
+ - Viciousness between parties
+ - Dems will collapse. CCP party is the master.
+ - Trump will be back in 2028. 
+ - Kosovo conflict.
+ - Dollar will collapse. 
+
