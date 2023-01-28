@@ -1,14 +1,30 @@
-Welcome to the Predictions wiki!
+# Welcome to the Predictions wiki!
 
-The Rise of Anti-Intellectualism
 
-Fleet of cars - washable seats
-Paper currency is done with.
+**The Rise of Anti-Intellectualism**
+ - Reading books and being a student for life is frowned upon. Burning books!!
+ - Humans needs social approval for learning.
+ - Celebration of stupidity.
+ - Opposition to subject matter experts.
+ - Allows people to replace facts with stupid beliefs
+ - My knowledge == Your ignorance, is not the same.
+ - Lack of respect for people who go to university and study
+ - Attitude of being curious is laughed upon.
+ - Flat earth movement is a good example. These are some recent problems plaguing humanity.
+ - Mega churches 
+ - Critical Race theory
 
-TODO: Citations and References
+**Fleet of cars** 
+ - washable seats to remove blood stains
+ - all of them look identical
 
-Short List
+**4-day week & 11-day fortnight**
+ - Shorter working days 
 
-United Health Care
-DOW-30 
-ProShares UltraPro Short Dow30 (SDOW)
+**Paper currency is done with.**
+ - gold?
+
+**Short List**
+* United Health Care
+* DOW-30 
+* ProShares UltraPro Short Dow30 (SDOW)
