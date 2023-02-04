@@ -18,6 +18,8 @@
 - Western countries - 
 - 2024 | Election disaster | final year for election (democracy failure)
 - Decentralized power
+- Smaller tribes - new ways of living
+- 
 
 ## Climate change agenda by WEF
 
