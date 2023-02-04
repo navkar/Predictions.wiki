@@ -1,6 +1,7 @@
 ## 2023 - 2044 Highlights
 #### Sama Dama - (astrolada) Lada Duncheva
 
+- UBI since pensions will break
 - Commodities boom in 2023 & peak in 2024 
 - Sell Gold if the price is good
 - US/Canada - Government sponsored deaths for homeless people
