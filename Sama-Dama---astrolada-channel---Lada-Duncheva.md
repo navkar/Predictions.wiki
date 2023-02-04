@@ -1,5 +1,5 @@
 ## 2023 - 2044 Highlights
-#### Sama Dama - (astrolada) Lada Duncheva
+#### [Sama // Practical Astrology](https://www.youtube.com/@TheFinancialAstrologer)
 
 - UBI since pensions will break apart. Digital passport and ID. 
   - Starts in Euro zone first
