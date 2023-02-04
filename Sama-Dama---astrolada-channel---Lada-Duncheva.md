@@ -17,6 +17,7 @@
 - Survival techniques in rural areas/wilderness
 - Western countries - 
 - 2024 | Election disaster | final year for election (democracy failure)
+- Decentralized power
 
 ## Climate change agenda by WEF
 
