@@ -1,10 +1,9 @@
-# Sama Dama - (astrolada) Lada Duncheva
-
-## 2023 - 2044
+## 2023 - 2044 Highlights
+#### Sama Dama - (astrolada) Lada Duncheva
 
 - Commodities boom in 2023 & peak in 2024 
-- Sell Gold if the price is good.
-- Saturn is the ruler of time (US/Canada - Government sponsored death)
+- Sell Gold if the price is good
+- US/Canada - Government sponsored deaths for homeless people
 - People passing away - Beginning spiritual death of Honor 
 - 1%-2% death due to Covid vaccine - (2% of 5 Billion)
 - Heart attack - myocardium 
@@ -12,10 +11,16 @@
 - Food shortage - Bad nutrition - more deaths
 - Global civil unrest
 - People revolting due to politicians liking war. Fated events are possible.
-- Survival techniques
+- Survival techniques in rural areas/wilderness
 - Western countries - 
 - 2024 | Election disaster | final year for election (democracy failure)
-- 
+
+## Climate change agenda by WEF
+
+- Step 1: Take over Russia for resources (food, natural gas etc)
+- Step 2: Take over China 
+- Step 3: 2030 One world currency, one world government - WEF
+
 
 
 
