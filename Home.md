@@ -56,5 +56,18 @@
  - AI based search
  - Scandal about EV batteries
  - Metaverse - Meta might be a flop. Incarnations of several Metaverses.
- - 
+ 
+**Update:  2yr US Treasury now at 4.8%.**
+- Fed will soon come out to indicate that only one rate hike left until pause (this will not be the pivot)
+- March FOMC will be the last hike
+- This will be very bullish
+- The real sell-off won't happen until May/July timeframe due to Fed adamant that no rate cuts in 2023
+- While the lowering of rate hike expectations will send yields lower short-term here, the lack of cuts in Q2/Q3 will send yields MUCH higher
+- It will be yields well north of 6% on 2 yr that forces the Fed to eventually cut and resume QE
+- The resulting rally will be spectacular (think 2020 rally)
+- There will be no black swan event, no crash in 2023...just unruly yields
+- The real crash happens in 2024/2025 as CPI goes to 12% and Fed resumes more aggressive tightening; potentially an over-nite 3% hike
+- Markets will have seen this movie before and be OUT
+- I'm still not ready to buy yet but if Gold sees $1788/oz I'll 'sell' lots of August '23 puts on GDXJ at $30 strike to make some income
+
 
