@@ -15,8 +15,7 @@
 - Global civil unrest
 - People revolting due to politicians liking war. Fated events are possible.
 - Survival techniques in rural areas/wilderness
-- Western countries - 
-- 2024 | Election disaster | final year for election (democracy failure)
+- Western countries - 2024 | Election disaster | final year for election (democracy failure)
 - Decentralized power
 - Smaller tribes - new ways of living
 
