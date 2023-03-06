@@ -72,3 +72,11 @@
 
 **Wealthion - The Market Will Hit A New Bottom By October | Tom McClellan**
 - www.mcoscillator.com
+
+**Beginning March 2023**
+
+- The government, rules, and regulations, we can expect those to change at a global level
+- The dissolution of the old structures of our society, in favor of creating new ideologies that will eventually lead to newer structures
+- What is your worth ? What do you deserve ? 
+- Restructure film industry or poetry in life (ads or lyrics)
+- 
