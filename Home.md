@@ -70,4 +70,5 @@
 - Markets will have seen this movie before and be OUT
 - I'm still not ready to buy yet but if Gold sees $1788/oz I'll 'sell' lots of August '23 puts on GDXJ at $30 strike to make some income
 
-
+**Wealthion - The Market Will Hit A New Bottom By October | Tom McClellan**
+- www.mcoscillator.com
