@@ -1,4 +1,4 @@
-# Welcome to the Predictions wiki!
+# The Lost Decade - The United States Of America
 
 * Feb 28th 2023 - Looks like a stock market drop.
 
