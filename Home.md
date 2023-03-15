@@ -80,3 +80,42 @@
 - What is your worth ? What do you deserve ? 
 - Restructure film industry or poetry in life (ads or lyrics)
 - 
+
+
+## Here is a list of predictions for Saturn in Pisces (2023 - 2025)
+
+In today’s world, we are facing themes such as serious drought and thirst, along with natural disasters such as events in the oceans and seas, floods, and tsunamis. This may cause problems such as water shortages, mass epidemics, and chemical poisoning in our countries. Hygiene will also be one of the most important agenda items of the year. Many dam accidents and dam breaches in history have occurred in this cycle.
+Addictions, drug, and alcohol problems may also increase, while news about institutions such as child welfare institutions, elderly care homes, and hospitals may also come to the fore. While there may be innovations in the media sector, psychological problems will also become more prominent and the need for subconscious studies will increase.
+
+* Well-Known Practitioners being “exposed” for being fake.
+* Medication shortages
+* Spiritualists becoming celebrities themselves (not just practitioner to the celebrity).
+* Lawsuits against spiritualists.
+* A fall in the amount of mainstream films being made.
+* As a result of the above, more people create “indie” films and make large profits from their work.
+* Indie filmmakers reach new heights.
+* Public opinion of big music artists turns negative, in a way that promotes small artists.
+* Hospital Shut downs.
+* Prison Shutdowns.
+* Prison secrets being revealed (mistreatment of inmates, etc).
+* Films exposing the medical field, prison complex.
+* Films geared toward mental health and spirituality.
+* More drug restrictions. Possibly a new lethal drug being introduced to the masses.
+* People deciding to live remotely.
+* A new non-covid related illness.
+* New restrictions on Only Fans workers, Adult Film industry, and other Sex Workers.
+* New viral diseases.
+* Masses in danger of losing homes, but deciding to fight back instead.
+* Social constructs start to dissolve (“Why do I need to behave this way if it doesn’t benefit me?”) en masse
+* Dissolution of things we once considered to be permanent.
+* Creation of laws and structures that promote “oneness.”
+* Metaverse becomes mainstream with a wide variety of users due to the nature of it promoting a sense of disillusionment and escapism.
+* People realizing the consequences and dangers of escapism. (“Florida Man attacks Neighbor because he believed he was still in the Metaverse VR”).
+* Films become interactive — start being shown in Virtual Reality headsets.
+* Film Renaissance.
+* New heights of creativity reached. Like barriers being pushed to new limits.
+* Mind control techniques being revealed.
+* More issues with sleep. There can be a new illness related to sleep.
+
+
+
