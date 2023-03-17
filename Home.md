@@ -117,5 +117,42 @@ Addictions, drug, and alcohol problems may also increase, while news about insti
 * Mind control techniques being revealed.
 * More issues with sleep. There can be a new illness related to sleep.
 
+## Sobhakritu Nama Samvatsara Ugadi Predictions (2023-24 quarterly)
 
+### 22 March – 30 June 2023 : 
+* 4 planets in pisces and later 3 planets in aries indicate unfavorable transits for many.
+* Administrators face a new challenge every day. 
+* Strikes, protests on streets, riots in North Indian states, collapse of buildings and bridges, road accidents are common.
+* USA faces extreme weather conditions and cyclones in the months of May-June 2023 around eclipses.
+* Recession effects can be seen all over the world.
+* Fire accidents possible in BIG factories.
+* Deaths of many celebrities in fields of literature, cinema and politics.
+* Religious heads can face allegations.
+
+### 01 July – 30 September 2023 : 
+* Major planets being either in opposition or quincunx causes HUGE unexpected events.
+* Russia-Ukraine war enters final stage.
+* Cross-Border Infiltrations from pakistan border into India will be caught.
+* BIG decisions taken by Indian government will be opposed by other parties.
+* Kerala, Tamil Nadu, Gujarat, Odisha, Andhra Pradesh, Maharashtra, Bengal states witness heavy rainfall and overflow of rivers.
+* Floods in south India, cyclone in Bay of Bengal cause heavy damage.
+* India-Pakistan relations worsen and cricket will be one reason (Asia Cup).
+* ISRO efforts will be successful in space research.
+
+### 01 October – 31 December 2023 : 
+* Cyclones continue in Bay of Bengal.
+* 2 eclipses in October 2023 destroy coastal districts of Odisha, Andhra, Tamil Nadu, Kerala and Bengal.
+* Avoid going on picnics during October 2023 as nature is against tourism.
+* Flight crashes can happen during this period.
+* BJP wins many state elections and becomes strong opposition in Telangana.
+* Economic recession takes away many jobs across the globe.
+
+### 01 January – 08 April 2024 : 
+* New Year celebrations can bring unexpected loss to human lives.
+* Share market improves and businesses flourish despite recession.
+* Unexpected and untimely rains during March 2024 causes damage to agriculture.
+* Terrorism increases in many countries.
+* USA strategies cause long term damage to Ukraine and Iraq.
+* Virus and Information Technology will be used as new war weapons.
+* Favorable transits for BJP during 2024 Lok Sabha elections in India.
 
